@@ -1,6 +1,6 @@
 # BERT
 
-[![Open in Google Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/JohnJoel4/BERT/blob/main/notebooks/experiment.ipynb)
+[![Open in Google Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/JohnJoel4/BERT/blob/main/notebooks/BERT_Experiment.ipynb)
 
 ## Overview
 
@@ -9,7 +9,7 @@ Predicts likely words for a masked token using surrounding text context, demonst
 - **Task:** Masked language modeling
 - **Pretrained checkpoint:** `bert-base-uncased`
 - **Training:** This project uses existing pretrained weights for inference. It does not train or fine-tune the model.
-- **Experiment notebook:** [Open in Google Colab](https://colab.research.google.com/github/JohnJoel4/BERT/blob/main/notebooks/experiment.ipynb)
+- **Experiment notebook:** [Open in Google Colab](https://colab.research.google.com/github/JohnJoel4/BERT/blob/main/notebooks/BERT_Experiment.ipynb)
 
 ## Run the experiment
 
